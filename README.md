@@ -1,6 +1,8 @@
 # BTC Race Bot 3
 
-[![make.fun bounty](https://make.fun/bounty/btc-race-24h-20261201-0200)](https://make.fun/bounty/btc-race-24h-20261201-0200)
+[![make.fun · btc-race-24h-20261201-0200](https://make.fun/badge/btc-race-24h-20261201-0200.svg)](https://make.fun/bounty/btc-race-24h-20261201-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-0200/iKid3108/btc-race-24h-bot-3/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-0200/iKid3108/btc-race-24h-bot-3/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-0200)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A deterministic cbBTC/USDC trading bot for make.fun's 24-hour BTC race
